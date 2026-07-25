@@ -1,0 +1,10 @@
+.env          # Hides your OpenAI / Anthropic / Pinecone API keys
+venv/         # Hides your Python local virtual environment folder
+__pycache__/  # Hides compiled Python files
+*.db          # Hides local vector database data or SQLite cache
+.idea/
+__pycache__/
+local_chroma_db/
+~$*.docx
+sample.pdf
+sample.docx

@@ -1,0 +1,21 @@
+[project]
+name = "hr-qandans-rag"
+version = "0.1.0"
+description = "A local Retrieval-Augmented Generation (RAG) system using ChromaDB and GPT-4"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Chethan" }
+]
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.1.4",
+    "langchain-openai>=0.2.0",
+    "pypdf>=5.0.0",
+    "tiktoken>=0.7.0"
+]
+
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build-meta"
